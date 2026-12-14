@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Slides</title>
+  <style>
+    :root { --red: #dc244c; --violet: #8547ff; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #ece6ff;
+      background:
+        radial-gradient(900px 500px at 110% -10%, rgba(133, 71, 255, 0.25), transparent 60%),
+        radial-gradient(700px 400px at -10% 110%, rgba(220, 36, 76, 0.2), transparent 60%),
+        #090e1a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 4rem 1.5rem;
+    }
+    h1 {
+      font-size: 2.6rem;
+      margin: 0 0 0.5rem;
+      background: linear-gradient(90deg, var(--red), var(--violet));
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p.lead { opacity: 0.7; margin: 0 0 3rem; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.25rem;
+      width: 100%;
+      max-width: 820px;
+    }
+    a.card {
+      display: block;
+      text-decoration: none;
+      color: inherit;
+      padding: 1.5rem;
+      border-radius: 1rem;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(133, 71, 255, 0.35);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+    a.card:hover { transform: translateY(-3px); border-color: var(--red); }
+    .kicker { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: #b9a3ff; }
+    .card h2 { font-size: 1.2rem; margin: 0.5rem 0; }
+    .card p { font-size: 0.9rem; opacity: 0.75; margin: 0; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <h1>Slides</h1>
+  <p class="lead">Talks built with Slidev</p>
+  <div class="grid">
+    <a class="card" href="./retrieval-pipelines/">
+      <div class="kicker">Deep dive</div>
+      <h2>Designing High-Performance Retrieval Pipelines Using Qdrant</h2>
+      <p>Data modeling, HNSW and filtering, quantization and memory tiers, hybrid and multi-stage queries, relevance shaping, and evaluation.</p>
+    </a>
+    <a class="card" href="./qdrant/">
+      <div class="kicker">Chonkie</div>
+      <h2>Building RAG pipelines with Chonkie</h2>
+      <p>Chunking, chefs, and the Qdrant handshake.</p>
+    </a>
+  </div>
+</body>
+</html>

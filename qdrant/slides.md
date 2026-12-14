@@ -7,6 +7,7 @@ info: |
 
   Learn more at chonkie.ai/blogs
 class: text-center
+routerMode: hash
 drawings:
   persist: false
 transition: slide-left

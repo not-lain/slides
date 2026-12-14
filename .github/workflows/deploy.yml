@@ -28,20 +28,21 @@ jobs:
       - name: Setup @antfu/ni
         run: npm i -g @antfu/ni
 
-      - name: Install dependencies
-        working-directory: qdrant
-        run: nci
-
-      - name: Build
-        working-directory: qdrant
-        run: nr build --base /${{github.event.repository.name}}/
+      - name: Build decks
+        run: |
+          mkdir -p site
+          cp index.html site/
+          for deck in qdrant retrieval-pipelines; do
+            (cd "$deck" && nci && nr build --base /${{github.event.repository.name}}/$deck/)
+            cp -r "$deck/dist" "site/$deck"
+          done
 
       - name: Setup Pages
         uses: actions/configure-pages@v4
 
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: qdrant/dist
+          path: site
 
   deploy:
     environment:

@@ -2,6 +2,15 @@
 
 This repository contains my collection of slides created with [Slidev](https://sli.dev/).
 
+## 📚 Decks
+
+| Folder | Talk | Live |
+| :-- | :-- | :-- |
+| [`retrieval-pipelines`](./retrieval-pipelines) | Designing High-Performance Retrieval Pipelines Using Qdrant | [open](https://not-lain.github.io/slides/retrieval-pipelines/) |
+| [`qdrant`](./qdrant) | Building RAG pipelines with Chonkie | [open](https://not-lain.github.io/slides/qdrant/) |
+
+All decks deploy to GitHub Pages from `.github/workflows/deploy.yml`, with an index page at the site root.
+
 ## 🚀 Getting Started
 
 ### Prerequisites
@@ -18,7 +27,7 @@ Make sure you have [Node.js](https://nodejs.org/) and [`pnpm`](https://pnpm.io/)
 
 2. **Navigate to a slide project:**
    ```bash
-   cd vectors
+   cd retrieval-pipelines   # or: cd qdrant
    ```
 
 3. **Install dependencies:**
