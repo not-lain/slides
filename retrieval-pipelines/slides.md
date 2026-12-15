@@ -270,7 +270,7 @@ Qdrant is a vector database. Its job is to store a lot of vectors and quickly fi
 
 # Your first search, in 15 lines
 
-```python {*|3|5-8|10-15|17-21|*}
+```python {*|3|6-9|11-16|18-22|*}
 from qdrant_client import QdrantClient, models
 
 client = QdrantClient(":memory:")   # a local Qdrant for experiments
